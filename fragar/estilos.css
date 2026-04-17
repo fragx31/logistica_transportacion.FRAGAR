@@ -1,0 +1,273 @@
+/*index*/
+body{
+background:linear-gradient(135deg,#3977f3e1,#0f1c2e);
+color:#fff;
+min-height: 100vh; 
+
+}
+
+header{
+position:sticky;top:0;
+background: #0B1220;
+backdrop-filter:blur(10px);
+padding:15px;
+text-align:center;
+}
+
+/* LOGO BASE */
+.logo img {
+    height: 75px;
+    filter: brightness(0.95) contrast(1.1);
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 0 10px rgb(255, 0, 0));
+}
+
+.menu a {
+    position: relative;
+    color: #eaeaea;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+/* LÍNEA OCULTA */
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #ff3b3b; /* rojo */
+    transition: width 0.3s ease;
+}
+
+/* HOVER */
+.menu a:hover::after {
+    width: 100%;
+}
+
+.hero{
+padding:120px 20px;
+text-align:center;
+}
+
+.image img{
+width:100%;
+max-width:500px;
+border-radius:20px;
+margin-top:20px;
+}
+
+
+
+
+
+/*servicios*/
+/* CONTENEDOR */
+.contenedor-cajas {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+/* CAJAS */
+.caja {
+    background: #111c33; /* azul oscuro neutro */
+    border: 1px solid #1f2d4d;
+    color: #d7dce7;
+    padding: 28px 20px;
+    border-radius: 10px;
+    transition: 0.25s ease;
+}
+/* HOVER (sutil, no agresivo) */
+.caja:hover {
+    transform: translateX(6px);
+    border-color: #ff3b3b;
+    background: #14223d;
+}
+/* TITULO */
+.caja h2 {
+    color: #e6eaf2;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+}
+/* TEXTO */
+.caja p {
+    color: #aab3c5;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+.contenedor-cards{
+  display: flex;
+  flex-direction: row; /* Esto las alinea horizontalmente */
+  gap: 15px;            /* Espacio entre cajas */
+  justify-content: center;
+}
+
+
+.contacto-container {
+  display: flex;         /* Alineación horizontal */
+  flex-wrap: wrap;       /* Se ajusta si la pantalla es pequeña */
+  gap: 20px;             /* Espacio entre cajas */
+  justify-content: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.caja-contacto {
+  text-decoration: none; /* Quita el subrayado del link */
+  color: #333;           /* Color de texto oscuro */
+  background: #ffffff;
+  border-radius: 12px;   /* Bordes redondeados */
+  padding: 15px 25px;
+  min-width: 250px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra suave */
+  transition: all 0.3s ease; /* Suaviza el efecto al pasar el mouse */
+  border: 1px solid #eee;
+}
+
+/* Efecto al pasar el mouse */
+.caja-contacto:hover {
+  transform: translateY(-5px); /* Sube un poquito la caja */
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15); /* Sombra más intensa */
+}
+
+/* Colores específicos para darle identidad */
+.email:hover {
+  border-left: 5px solid #ea4335; /* Color rojo Gmail */
+}
+
+.whatsapp:hover {
+  border-left: 5px solid #25d366; /* Color verde WhatsApp */
+}
+
+.contenido {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icono {
+  font-size: 2rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.caja-contacto p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666; /* El gris solo afectará a estas cajas */
+}
+.caja-contacto h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+
+footer{
+background:#070c16;
+padding:5px;
+text-align:center;
+ margin-top: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section {
+    padding: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* TITULOS */
+.section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* CARDS */
+.card {
+    background: #111c33;
+    border: 1px solid #1f2d4d;
+    padding: 20px 25px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+   transform: translateX(6px);
+    border-color: #ff3b3b;
+    background: #14223d;
+}
+
+/* TEXTO */
+.section p {
+    color: #b8c0d4;
+    margin-bottom: 20px;
+}
+
+/* IMAGEN */
+.imagen img {
+    width: 420px;
+    margin-top: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ANIMACIÓN SUAVE */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section {
+        padding: 30px 20px;
+    }
+
+    .image img {
+        width: 280px;
+    }
+}
